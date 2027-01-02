@@ -56,6 +56,12 @@
 
 Ещё есть подборка идей именно на праздники: [чем заняться на каникулах](https://ulikinet.ru/chem-zanyatsya-na-kanikulah/). Пригодится, если думаете, как растянуть удовольствие на все выходные.
 
+## Все гиды и форматы расследований (46 дел)
+
+- [Документальный детектив для компании и двоих](https://ulikinet.ru/detektiv-dlya-kompanii/) · [каталог 46 дел в GitHub Pages](https://itechnoera-hub.github.io/browser-detective-games-ru/detektivnye-igry-onlajn-katalog-46-del.html)
+- [Детективные игры онлайн в браузере](https://ulikinet.ru/detektivnye-igry-onlajn/) · [обзор 2027](https://itechnoera-hub.github.io/browser-detective-games-ru/luchshie-detektivnye-igry-onlajn-2027.html)
+- [Квест дома для компании](https://ulikinet.ru/kvest-doma-dlya-kompanii/) · [подарок паре и друзьям](https://itechnoera-hub.github.io/browser-detective-games-ru/podarok-pare-i-druzyam.html) · [семейные дела 12+](https://itechnoera-hub.github.io/browser-detective-games-ru/semya-12-plus.html)
+
 ## Мини-FAQ
 
 ### Нужен ли ведущий?
